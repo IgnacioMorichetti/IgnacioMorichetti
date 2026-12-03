@@ -16,7 +16,7 @@
 
 ## 👋 About me
 
-Software Development student at **UNCuyo–ITU** (graduating 2027) who likes building and shipping real products, front to back. I work across the stack — **React + TypeScript** on the front end, **Spring Boot + REST APIs** on the back end, with **SQL Server, MongoDB, PostgreSQL and Docker** on the infrastructure side. Lately I've been building complete products on **Next.js + Supabase**, from the database to the deploy.
+Software Development student at **UNCuyo–ITU** (graduating 2027) who likes building and shipping real products, front to back. I work across the stack — **React + TypeScript** on the front end, **Spring Boot + REST APIs** on the back end, with **SQL Server, MongoDB, PostgreSQL and Docker** on the infrastructure side. Lately I've been building complete products on **Next.js + Supabase**, from the database to the deploy, and shipping **freelance websites for real clients** — from the first mockup to the custom domain.
 
 🌎 Based in Mendoza, Argentina — **open to remote roles**. Spanish (native) · English (C1).
 
@@ -75,6 +75,37 @@ Lost-and-found software for organizations (airports, hotels, clubs, festivals). 
   <img src="assets/rastro-busqueda.jpg" alt="Rastro public search page" width="49%" />
   <img src="assets/rastro-organizaciones.jpg" alt="Rastro landing page for organizations" width="49%" />
 </p>
+
+### 💼 Freelance — client websites
+Three sites designed and built for real businesses, iterated with each client on mockups and **live on their own domains**. All of them sell through **WhatsApp**: every button opens a chat with the product already written in.
+
+<table>
+  <tr>
+    <td width="33%" valign="top">
+      <a href="https://adesso.com.ar"><img src="assets/ads-adesso.jpg" alt="ADS — Adesso Development landing page" /></a>
+      <br><b>🏗️ ADS · Adesso Development</b><br>
+      Landing for an importer and distributor of wire mesh and fabrics. Product catalog with per-product WhatsApp inquiries, self-hosted fonts and a world map with shipping routes generated in Python from Natural Earth data. 12 Playwright end-to-end tests.<br>
+      <code>Astro</code> · <code>Playwright</code> · <code>Cloudflare Pages</code><br>
+      🌐 <a href="https://adesso.com.ar">adesso.com.ar</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://highmindclothing.com.ar"><img src="assets/highmind.jpg" alt="HIGHMIND clothing catalog" /></a>
+      <br><b>🖤 HIGHMIND — Streetwear</b><br>
+      Catalog for a clothing brand: category filters, product sheets with gallery, sizes and per-size stock; the order goes to WhatsApp already written. Image pipeline with sharp and privacy-friendly analytics.<br>
+      <code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Motion</code> · <code>Vercel</code><br>
+      🌐 <a href="https://highmindclothing.com.ar">highmindclothing.com.ar</a>
+    </td>
+    <td width="33%" valign="top">
+      <a href="https://richyrichardy.com.ar"><img src="assets/richy-richardy.jpg" alt="Richy Richardy guitars landing page" /></a>
+      <br><b>🎸 Richy Richardy — Guitars</b><br>
+      Bilingual (ES/EN) landing for an electric-guitar maker, with country-based language routing at the edge, background-removed product photos and click tracking with Umami.<br>
+      <code>Next.js</code> · <code>TypeScript</code> · <code>Tailwind CSS</code> · <code>Motion</code> · <code>Vercel</code><br>
+      🌐 <a href="https://richyrichardy.com.ar">richyrichardy.com.ar</a>
+    </td>
+  </tr>
+</table>
+
+🔒 Private repositories (client work)
 
 ### 🔐 Inventario Seguro — Full-Stack
 Secure lab-equipment inventory system built in a 4-person Agile team. REST API with a **dual-database architecture (SQL Server + MongoDB)** and 17 passing unit & integration tests.
